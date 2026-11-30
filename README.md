@@ -1,4 +1,4 @@
-# Android Build & Test Infrastructure — Take-Home Submission
+# Android Build & Test Infrastructure
 
 A deterministic JSON-to-job-plan prototype for the Android build/test orchestration
 take-home exercise, plus the production architecture it previews.

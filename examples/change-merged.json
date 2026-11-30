@@ -1,0 +1,11 @@
+{
+  "event_type": "change-merged",
+  "change_id": "Ia1b2c3d4e5f60718293a4b5c6d7e8f9001122334",
+  "revision": 2,
+  "project": "platform/frameworks/base",
+  "branch": "main",
+  "build_target": "aosp_arm64-userdebug",
+  "commit_sha": "7f8e9d0c1b2a",
+  "author_email": "dev@example.com",
+  "timestamp": "2026-11-06T19:00:00Z"
+}

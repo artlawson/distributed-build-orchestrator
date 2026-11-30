@@ -1,0 +1,17 @@
+# Python
+.venv
+.venv.nosync/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.jobplanner_store.json
+.jobplanner_store.json.lock
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp

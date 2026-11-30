@@ -1,0 +1,7 @@
+{
+  "event_type": "change-updated",
+  "revision": "not-an-int",
+  "project": "platform/frameworks/base",
+  "build_target": "aosp_arm64-userdebug",
+  "commit_sha": "not-hex!!"
+}
